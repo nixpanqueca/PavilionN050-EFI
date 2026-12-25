@@ -25,10 +25,10 @@ Changes to Config.plist:
 ---
 
 Changes in general:
-- Removed VoodooPS2Mouse.kext PlugIn from VoodooPS2Controller, because it was causing conflict and making the trackpad not work. This is actually unecessary because we're not using a PS2 **mouse** on this PC
+- Removed VoodooPS2Mouse.kext PlugIn from VoodooPS2Controller, because it was causing conflict and making the trackpad not work. This is actually unnecessary because we're not using a PS2 **mouse** on this PC
 - Added all the kexts to get wi-fi and Bluetooth working on the 7260, **but** this is not the stock card of this pc, so be careful if you'll be using this EFI, because i bought this card off the internet. The stock one is a Ralink RT3290, that is not compatible with MacOS at all (and also is a pretty terrible card)
-- all the AppleID stuff is fixed here, althought this is fixed just for my specific card in the Mini-PCIe slot that **my** mobo uses. 
+- all the AppleID stuff is fixed here, although this is fixed just for my specific card in the Mini-PCIe slot that **my** mobo uses. 
 - There's one SSDT I crafted using SSDTTime, used to fix trackpads on laptops, you might aswell check if this fix is compatible with your computer, because the ACPI tables *might be* different. But if you wanna check, my ACPI table is included in this repo.
 ---
 ### AHEM
-I am **NOT** responsible for bricked or non-working laptops, unbootable OS because you used my ACPI table in your laptop, accidental thermonuclear bomb creation, intergalactical wars between Apple and hackintoshers and etc.
+*Use this EFI at your own risk, and always make a backup of your current EFI before making changes.* I am **NOT** responsible for bricked or non-working laptops, unbootable OS because you used my ACPI table in your laptop, accidental thermonuclear bomb creation, intergalactical wars between Apple and hackintoshers, etc.
